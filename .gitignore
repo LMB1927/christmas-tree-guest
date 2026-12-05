@@ -1,0 +1,8 @@
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# 照片需随仓库推送到 Pages 才能在线上展示，不再忽略 images/
+# images/
